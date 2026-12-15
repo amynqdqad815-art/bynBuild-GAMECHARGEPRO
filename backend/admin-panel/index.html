@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAME CHARGE PRO — لوحة الإدارة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form id="loginForm" class="card login-card">
+    <h1 class="logo">GAME CHARGE <span>PRO</span></h1>
+    <p class="muted">لوحة الإدارة — للمالك فقط</p>
+    <input id="email" type="email" placeholder="البريد الإلكتروني" autocomplete="username" required>
+    <input id="password" type="password" placeholder="كلمة المرور" autocomplete="current-password" required>
+    <button class="btn primary" type="submit">دخول</button>
+    <p id="loginErr" class="err"></p>
+  </form>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="side">
+    <h1 class="logo">GAME CHARGE <span>PRO</span></h1>
+    <nav id="nav"></nav>
+    <button id="logout" class="btn ghost">خروج</button>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="modal" class="modal hidden"><div class="card modal-body" id="modalBody"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
