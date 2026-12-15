@@ -16,11 +16,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
-
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: '8.2'
+
+      # Android SDK is preinstalled on ubuntu-latest; just accept licenses.
+      - name: Accept SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
