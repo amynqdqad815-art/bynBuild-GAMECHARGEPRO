@@ -1,0 +1,8 @@
+.env
+node_modules/
+uploads/
+backups/
+app/android/
+app/build/
+app/.dart_tool/
+app/pubspec.lock
